@@ -6,3 +6,4 @@ temp_*
 .DS_Store
 .idea/
 .vscode/
+venv310/
