@@ -4,6 +4,7 @@ import shutil
 import cv2
 import numpy as np
 import pytesseract
+
 import easyocr
 from fastapi import FastAPI, UploadFile, File
 
@@ -41,7 +42,7 @@ def order_points(pts):
 
 def four_point_transform(image, pts):
     rect = order_points(pts)
-    (tl, tr, br, bl) = rect
+    tl, tr, br, bl = rect
 
     widthA = np.linalg.norm(br - bl)
     widthB = np.linalg.norm(tr - tl)
